@@ -1,0 +1,311 @@
+/* ===== ESTILOS GENERALES ===== */
+
+/* Toda la página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1E1E1E;
+    background-color: #FFFFFF;
+    margin: 0;
+}
+
+/* Títulos de las secciones y tarjetas */
+h2,
+h3 {
+    color: #3E5B2E;
+}
+
+/* Todas las imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Encabezado */
+header {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 30px;
+    background-color: #3E5B2E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+}
+
+/* Lista del menú */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Enlaces del menú */
+nav a {
+    color: #EFE6D2;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;       
+}
+
+/* Resaltar enlace al pasar el ratón por encima */
+nav a:hover {
+    background-color: #6B8F47;
+}
+
+/* Página en la que estamos */
+nav a.activo {
+    background-color: #EFE6D2;
+    color: #3E5B2E;
+    font-weight: bold;
+}
+
+/* Nombre de la empresa */
+.logo {
+    color: #EFE6D2;
+    font-size: 24px;           
+    font-weight: bold;         
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== PORTADA ===== */
+.portada {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/caballonoche.png");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 150px 30px;
+}
+
+/* Título de la portada */
+.portada h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    background-color: #EFE6D2;
+    color: #3E5B2E;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== QUIÉNES SOMOS ===== */
+.sobre-nosotros {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Foto de la finca */
+.sobre-nosotros img {
+    width: 50%;
+    border-radius: 12px;
+}
+
+/* ===== EXPERIENCIAS ===== */
+.experiencias {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* Cuadrícula de tarjetas */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 30px 0;
+}
+
+/* Cada tarjeta */
+.tarjetas article {
+    background-color: #EFE6D2;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Textos de las tarjetas */
+.tarjetas h3,
+.tarjetas p {
+    padding: 0 20px;
+}
+
+/* Cuadrícula de dos columnas */
+.dos-columnas {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Precio de cada experiencia */
+.precio {
+    color: #3E5B2E;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ===== PRESUPUESTO ===== */
+.presupuesto {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+/* Campos uno debajo de otro */
+.presupuesto form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Casillas para escribir */
+.presupuesto input,
+.presupuesto textarea {
+    padding: 12px;
+    border: 1px solid #3E5B2E;
+    border-radius: 8px;
+    font: inherit;
+}
+
+/* Privacidad */
+.privacidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== CONTACTO ===== */
+
+/* Portada con la foto de la finca */
+.portada-contacto {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/imagenfinca.png");
+    padding: 90px 30px;
+}
+
+.contacto {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+/* Datos y mapa en dos columnas */
+.contacto-columnas {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Dirección de la página de contacto */
+.contacto address {
+    line-height: 1.6;
+    margin-bottom: 50px;
+}
+
+/* Mapa */
+.contacto figure {
+    width: 60%;
+    margin: 0;
+}
+
+.contacto figure img {
+    border-radius: 12px;
+}
+
+/* Texto debajo del mapa */
+.contacto figcaption {
+    font-size: 14px;
+}
+
+/* ===== AVISO LEGAL ===== */
+.legal {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #3E5B2E;
+    color: #EFE6D2;
+    text-align: center;
+}
+
+/* Dirección */
+address {
+    font-style: normal;    /* quita la cursiva que trae address */
+}
+
+/* Enlaces del pie */
+footer a {
+    color: #EFE6D2;
+}
+
+/* Lista de redes sociales */
+footer ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    justify-content: center;
+}
+
+/* ===== MÓVIL ===== */
+@media (max-width: 768px) {
+
+    /* Cabecera: logo arriba y menú debajo */
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* El menú salta de línea si no cabe */
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Tarjetas de una en una */
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    /* Columnas una debajo de otra */
+    .sobre-nosotros,
+    .contacto-columnas {
+        flex-direction: column;
+    }
+
+    /* Foto y mapa a todo el ancho */
+    .sobre-nosotros img,
+    .contacto figure {
+        width: 100%;
+    }
+
+    /* Portada más pequeña */
+    .portada {
+        padding: 80px 20px;
+    }
+
+    .portada h1 {
+        font-size: 32px;
+    }
+
+}

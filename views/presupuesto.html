@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuestos | Finca La Luna</title>
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- CABECERA: logo y menú -->
+    <header>
+        <!-- Nombre de la empresa (lleva a la portada) -->
+        <a href="../index.html" class="logo">
+            <img src="../images/iconos/logofinca.png" alt="" width="40" height="43">
+            Finca La Luna
+        </a>
+
+        <!-- Menú de navegación -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Experiencias</a></li>
+                <li><a href="presupuesto.html" class="activo">Presupuestos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- Formulario de presupuesto -->
+        <section class="presupuesto">
+            <h1>Pide tu presupuesto</h1>
+            <p>Cuéntanos qué te gustaría hacer y te responderemos con un precio a tu medida.</p>
+
+            <form>
+                <!-- Nombre -->
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <!-- Correo electrónico -->
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <!-- Teléfono -->
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" title="Escribe 9 números, sin espacios" required>
+
+                <!-- Mensaje -->
+                <label for="mensaje">Solicite más información</label>
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+                <!-- Política de privacidad -->
+                <div class="privacidad">
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">He leído y acepto la <a href="aviso-legal.html">política de
+                            privacidad</a>
+                    </label>
+                </div>
+
+                <!-- Botón de enviar -->
+                <button type="submit" class="boton">Enviar solicitud</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <!-- Dirección y teléfono -->
+        <address>
+            Finca La Luna<br>
+            Camino de los Naranjos, s/n<br>
+            11340 San Martín del Tesorillo, Cádiz<br>
+            Teléfono: <a href="tel:+346359858121">6359858121</a>
+        </address>
+
+        <!-- Redes sociales -->
+        <ul>
+            <li>
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../images/iconos/instagram.png" alt="Instagram" width="40" height="40">
+                </a>
+            </li>
+            <li>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../images/iconos/facebook.png" alt="Facebook" width="40" height="40">
+                </a>
+            </li>
+        </ul>
+
+        <!-- Aviso legal -->
+        <p><a href="aviso-legal.html">Aviso legal</a></p>
+
+        <!-- Copyright -->
+        <p>© 2026 Finca La Luna. Todos los derechos reservados.</p>
+
+    </footer>
+</body>
+
+</html>

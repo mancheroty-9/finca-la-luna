@@ -1,0 +1,1 @@
+Esta web no utiliza JavaScript, solo HTML5 y CSS3.
